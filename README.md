@@ -2,16 +2,16 @@ Serverless To-Do API (AWS)
 
 Overview
 
-This project implements a serverless REST API using AWS services to manage a simple to-do list. The API supports basic CRUD operations without managing servers.
+This project demonstrates a serverless REST API built using AWS services to manage a simple to-do list. The API allows users to perform basic CRUD operations without managing servers.
 
 Architecture
 
-- Amazon API Gateway exposes REST endpoints.
-- AWS Lambda processes API requests.
-- Amazon DynamoDB stores tasks.
-- Amazon S3 hosts the frontend.
-- Amazon CloudWatch logs system activity.
-- AWS IAM manages permissions.
+- Amazon API Gateway exposes REST endpoints
+- AWS Lambda handles backend logic
+- Amazon DynamoDB stores data
+- Amazon S3 hosts the frontend
+- Amazon CloudWatch logs activity
+- AWS IAM manages permissions
 
 Architecture Diagram
 
@@ -20,23 +20,20 @@ Architecture Diagram
 API Endpoints
 
 Method| Endpoint
-POST| /create
 GET| /tasks
 
-Deployment (Minimal)
+Deployment Steps
 
 1. Create DynamoDB table "Todos" with primary key "id"
-2. Create one Lambda function
-3. Connect it to API Gateway
-4. Upload frontend to S3
+2. Create Lambda function and upload code
+3. Connect Lambda to API Gateway
+4. Deploy API
+5. Upload frontend to S3 (optional)
 
 Learning Outcomes
 
-- Serverless architecture basics
-- API Gateway + Lambda integration
+- Serverless architecture design
+- API Gateway and Lambda integration
 - DynamoDB usage
-- IAM and CloudWatch basics
-
-Author
-
-Razan 
+- IAM roles and permissions
+- CloudWatch monitoring
